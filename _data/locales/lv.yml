@@ -1,1 +1,31 @@
-{}
+site_title: openSUSE dokumentācija
+site_title_short: Dokumentācija
+site_description: openSUSE dokumentācija sistēmu administratoriem un darbvirsmas
+  lietotājiem.
+site_copyright: © 2010–2021 SUSE LLC, © 2010–2021 openSUSE veidotāji.
+distros: Distributīvu dokumentācija
+tools: Rīku dokumentācija
+search: Meklēt
+translate: Tulkot šo lapu
+archive_menu: Arhīva versijas
+develop_menu: Izstrādes versijas
+legal_information: Juridiskā informācija
+source_code: Pirmkods
+style_guide: Dokumentācijas stila rokasgrāmata
+file_issue: Atradāt problēmu?
+end_of_life: atbalsts beidzies
+develop: izstrādes versija
+installer_guide: Agama instalatora rokasgrāmata
+startup_guide: Darba sākšanas rokasgrāmata
+gnome_user_guide: GNOME lietotāja rokasgrāmata
+reference_guide: Uzziņu rokasgrāmata
+security_guide: Drošības rokasgrāmata
+tuning_guide: Sistēmas analīzes un pielāgošanas rokasgrāmata
+virtualization_guide: Virtualizācijas rokasgrāmata
+autoyast_guide: AutoYaST rokasgrāmata
+release_notes: Laidiena piezīmes
+archive_title: Arhīva versijas
+archive_description: Dokumentācija veciem openSUSE laidieniem, kas vairs netiek 
+  uzturēti.
+develop_title: Izstrādes versijas
+develop_description: Šie openSUSE laidieni pašlaik tiek izstrādāti.
