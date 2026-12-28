@@ -2,7 +2,10 @@
 
 Built with [openSUSE Jekyll Theme](https://github.com/openSUSE/jekyll-theme).
 
-Note that this repo only contains the home page of the site.
+Note that this repo only contains the home page of the site and the
+[first steps page](first-steps/index.md) for new users. Recheck that page for each
+Leap release and when changes in Tumbleweed affect it, and update its "Last
+checked" line.
 Actual documents are from:
 
 - https://github.com/SUSE/doc-sle
