@@ -5,8 +5,11 @@ layout: main
   <div class="container">
     <h1>{{ locale.site_title}}</h1>
     <p class="lead">{{ locale.site_description }}</p>
-    <a class="btn btn-primary" href="{{ '/first-steps/' | prefix_locale }}">
+    <a class="btn btn-primary mb-2" href="{{ '/first-steps/' | prefix_locale }}">
       {{ locale.first_steps | default: site.data.locales.en.first_steps }}
+    </a>
+    <a class="btn btn-primary mb-2" href="{{ '/ideas/' | prefix_locale }}">
+      {{ locale.ideas | default: site.data.locales.en.ideas }}
     </a>
   </div>
 </header>

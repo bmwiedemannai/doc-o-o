@@ -106,6 +106,8 @@ flatpak install flathub org.videolan.VLC
 
 Zypper does not update Flatpaks. Use Discover or Software, or run `flatpak update`.
 
+Looking for inspiration? See [what you can do with openSUSE]({{ '/ideas/' | prefix_locale }}).
+
 ## 5. Play videos and music
 
 Most videos work once you have [updated your system](#update-your-system): the first update also installs the decoder for H.264, the most common format. Free formats such as VP9 and AV1 work from the start.

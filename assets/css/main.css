@@ -35,3 +35,15 @@
   z-index: 1000;
   border-radius: 0;
 }
+
+@media (max-width: 575.98px) {
+  .ideas .table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .ideas .table th,
+  .ideas .table td {
+    padding: .5rem .25rem;
+  }
+}

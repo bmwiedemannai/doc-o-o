@@ -4,6 +4,7 @@ site_description: openSUSE documentation for both system administrators and desk
 site_copyright: © 2010–2021 SUSE LLC, © 2010–2021 openSUSE contributors.
 
 first_steps: First steps after installing
+ideas: What you can do with openSUSE
 
 distros: Distribution docs
 tools: Tool docs
